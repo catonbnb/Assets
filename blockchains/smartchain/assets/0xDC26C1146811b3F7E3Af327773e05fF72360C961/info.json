@@ -1,0 +1,14 @@
+{
+  "name": "LUXGIRL",
+  "symbol": "LUXGI",
+  "type": "BEP20",
+  "decimals": 18,
+  "status": "active",
+  "id": "0xDc26C1146811b3F7E3aF327773e05Ff72360c961",
+  "links": {
+    "website": "https://luxgirl.io",
+    "telegram": "https://t.me/luxgirlofficial"
+  },
+  "tags": ["luxury", "defi"]
+}
+
